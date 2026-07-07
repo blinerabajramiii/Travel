@@ -3,17 +3,912 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Travel Website</title>
+    <title>Blue Horizon Travel</title>
+    <meta name="description" content="Luxury travel experiences crafted for your next unforgettable escape.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <section class="hero">
-        <div class="container">
-            <h1 class="hero-title">Blue Horizon Travel</h1>
-            <p class="hero-subtitle">Discover the art of extraordinary travel.</p>
-            <a href="#" class="btn btn-accent btn-lg">Explore places that stay in your heart forever.</a>
+    <header class="hero">
+        <nav class="top-nav container">
+            <a href="#" class="brand" aria-label="Blue Horizon Travel home">
+                <img src="logo.svg" alt="Blue Horizon Travel logo" class="brand-mark" width="260" height="84">
+            </a>
+            <div class="nav-links">
+                <a href="#destinations">Destinations</a>
+                <a href="#process">How it works</a>
+                <a href="#experience">Experience</a>
+            </div>
+        </nav>
+
+        <div class="hero-content container reveal">
+            <p class="eyebrow">Luxury travel • Curated escapes</p>
+            <h1>Discover Your Next Horizon</h1>
+            <p class="hero-subtitle">Luxury travel experiences crafted just for you, with timeless design and effortless planning.</p>
+            <div class="hero-actions">
+                <a href="#" class="btn btn-primary">Start Planning</a>
+                <a href="#destinations" class="btn btn-secondary">Explore Destinations</a>
+            </div>
+            <div class="hero-stats">
+                <div>
+                    <strong>4.9/5</strong>
+                    <span>Guest satisfaction</span>
+                </div>
+                <div>
+                    <strong>24/7</strong>
+                    <span>Concierge support</span>
+                </div>
+                <div>
+                    <strong>100+</strong>
+                    <span>Exclusive stays</span>
+                </div>
+            </div>
         </div>
-    </section>
+    </header>
+
+    <main>
+        <section id="destinations" class="section destinations-section">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Featured escapes</p>
+                    <h2>Where the world feels effortless</h2>
+                    <p>Discover extraordinary destinations chosen for beauty, comfort, and memorable experiences.</p>
+                </div>
+
+                <div class="destination-grid">
+                    <article class="destination-card reveal">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80" alt="Tropical beach paradise">
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <span class="tag">Luxury</span>
+                                <span class="rating">★★★★★</span>
+                            </div>
+                            <h3>Maldives</h3>
+                            <p>Private villas, crystal water, and sunset dinners above the sea.</p>
+                        </div>
+                    </article>
+
+                    <article class="destination-card reveal">
+                        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80" alt="Mountain lake view">
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <span class="tag">Adventure</span>
+                                <span class="rating">★★★★★</span>
+                            </div>
+                            <h3>Swiss Alps</h3>
+                            <p>Glacier views, alpine lodges, and quiet luxury in the clouds.</p>
+                        </div>
+                    </article>
+
+                    <article class="destination-card reveal">
+                        <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=900&q=80" alt="Santorini cliffside view">
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <span class="tag">Relaxation</span>
+                                <span class="rating">★★★★★</span>
+                            </div>
+                            <h3>Santorini</h3>
+                            <p>Whitewashed stays, sea views, and golden evenings that glow.</p>
+                        </div>
+                    </article>
+
+                    <article class="destination-card reveal">
+                        <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?auto=format&fit=crop&w=900&q=80" alt="Luxury resort in Bali">
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <span class="tag">Wellness</span>
+                                <span class="rating">★★★★★</span>
+                            </div>
+                            <h3>Bali</h3>
+                            <p>Serene retreats, jungle spa days, and warm island hospitality.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section offers-section">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Special offers</p>
+                    <h2>Special Offers</h2>
+                    <p>Discover exclusive travel deals carefully selected for your next unforgettable journey.</p>
+                </div>
+
+                <div class="deal-banner reveal">
+                    <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1600&q=80" alt="Luxury beach escape at sunset">
+                    <div class="deal-banner-content">
+                        <span class="tag">Deal of the Week</span>
+                        <h3>Maldives Escape</h3>
+                        <p>Reserve your private overwater villa and enjoy a limited-time offer before the season closes.</p>
+                        <div class="countdown" aria-label="Countdown to special offer deadline">
+                            <div><strong id="days">03</strong><span>Days</span></div>
+                            <div><strong id="hours">12</strong><span>Hours</span></div>
+                            <div><strong id="minutes">28</strong><span>Minutes</span></div>
+                        </div>
+                        <a href="#" class="btn btn-primary book-now" data-offer="maldives-week">Book Now</a>
+                    </div>
+                </div>
+
+                <div class="offer-grid">
+                    <article class="offer-card reveal">
+                        <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=80" alt="Maldives resort overwater villas">
+                        <div class="offer-content">
+                            <div class="offer-top">
+                                <span class="tag">30% OFF</span>
+                                <span class="rating">★★★★★</span>
+                            </div>
+                            <h3>Maldives Escape</h3>
+                            <p>Ocean-view villas, candlelit dinners, and a private island retreat.</p>
+                            <div class="offer-meta">
+                                <span><strong>$2,180</strong> <del>$3,120</del></span>
+                                <span>6 nights</span>
+                            </div>
+                            <a href="#" class="btn btn-primary book-now" data-offer="maldives">Book Now</a>
+                        </div>
+                    </article>
+
+                    <article class="offer-card reveal">
+                        <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=900&q=80" alt="Santorini village with sea views">
+                        <div class="offer-content">
+                            <div class="offer-top">
+                                <span class="tag">25% OFF</span>
+                                <span class="rating">★★★★★</span>
+                            </div>
+                            <h3>Santorini, Greece</h3>
+                            <p>Sunset suites, caldera views, and intimate island dining.</p>
+                            <div class="offer-meta">
+                                <span><strong>$1,640</strong> <del>$2,190</del></span>
+                                <span>5 nights</span>
+                            </div>
+                            <a href="#" class="btn btn-primary book-now" data-offer="santorini">Book Now</a>
+                        </div>
+                    </article>
+
+                    <article class="offer-card reveal">
+                        <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=900&q=80" alt="Italian countryside and villa">
+                        <div class="offer-content">
+                            <div class="offer-top">
+                                <span class="tag">20% OFF</span>
+                                <span class="rating">★★★★★</span>
+                            </div>
+                            <h3>Romantic Italy</h3>
+                            <p>Historic villas, vineyard stays, and private transfers through Tuscany.</p>
+                            <div class="offer-meta">
+                                <span><strong>$1,980</strong> <del>$2,480</del></span>
+                                <span>7 nights</span>
+                            </div>
+                            <a href="#" class="btn btn-primary book-now" data-offer="italy">Book Now</a>
+                        </div>
+                    </article>
+
+                    <article class="offer-card reveal">
+                        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80" alt="Mountain landscape in Thailand">
+                        <div class="offer-content">
+                            <div class="offer-top">
+                                <span class="tag">Free Transfer</span>
+                                <span class="rating">★★★★★</span>
+                            </div>
+                            <h3>Thailand Adventure</h3>
+                            <p>Island hopping, jungle stays, and curated local experiences.</p>
+                            <div class="offer-meta">
+                                <span><strong>$1,460</strong> <del>$1,820</del></span>
+                                <span>8 nights</span>
+                            </div>
+                            <a href="#" class="btn btn-primary book-now" data-offer="thailand">Book Now</a>
+                        </div>
+                    </article>
+
+                    <article class="offer-card reveal">
+                        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80" alt="Luxury Dubai skyline at sunset">
+                        <div class="offer-content">
+                            <div class="offer-top">
+                                <span class="tag">Save €400</span>
+                                <span class="rating">★★★★★</span>
+                            </div>
+                            <h3>Dubai Luxury Escape</h3>
+                            <p>Skyline suites, private desert adventures, and elevated hospitality.</p>
+                            <div class="offer-meta">
+                                <span><strong>$2,740</strong> <del>$3,140</del></span>
+                                <span>5 nights</span>
+                            </div>
+                            <a href="#" class="btn btn-primary book-now" data-offer="dubai">Book Now</a>
+                        </div>
+                    </article>
+
+                    <article class="offer-card reveal">
+                        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=80" alt="Cherry blossom season in Japan">
+                        <div class="offer-content">
+                            <div class="offer-top">
+                                <span class="tag">Early Bird</span>
+                                <span class="rating">★★★★★</span>
+                            </div>
+                            <h3>Japan Spring Tour</h3>
+                            <p>Private ryokan stays, cherry blossom routes, and elegant city stays.</p>
+                            <div class="offer-meta">
+                                <span><strong>$2,310</strong> <del>$2,760</del></span>
+                                <span>9 nights</span>
+                            </div>
+                            <a href="#" class="btn btn-primary book-now" data-offer="japan">Book Now</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="process" class="section process-section">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">How it works</p>
+                    <h2>Your journey unfolds beautifully</h2>
+                    <p>We turn your travel ideas into a calm, confident plan with thoughtful details at every step.</p>
+                </div>
+
+                <div class="process-grid">
+                    <article class="process-card reveal">
+                        <div class="process-icon">✦</div>
+                        <h3>Tell us your dream</h3>
+                        <p>Share your style, pace, and must-have moments, and we begin shaping your ideal escape.</p>
+                    </article>
+
+                    <article class="process-card reveal">
+                        <div class="process-icon">⌁</div>
+                        <h3>We design your journey</h3>
+                        <p>Our team blends luxury stays, local experiences, and smart recommendations into one seamless route.</p>
+                    </article>
+
+                    <article class="process-card reveal">
+                        <div class="process-icon">✈</div>
+                        <h3>Experience perfection</h3>
+                        <p>Every detail arrives ready for you, from arrival to final sunset, with ease and elegance.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section experience-section">
+            <div class="container experience-layout">
+                <div class="experience-image reveal">
+                    <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80" alt="Luxury ocean-view villa">
+                </div>
+                <div class="experience-content reveal">
+                    <p class="eyebrow">Travel beyond expectations</p>
+                    <h2>Handpicked stays, curated experiences, and seamless travel planning.</h2>
+                    <p>Every trip is designed with comfort, beauty, and personal detail in mind, so you can simply enjoy the journey.</p>
+                    <ul class="feature-list">
+                        <li>24/7 concierge support</li>
+                        <li>AI-powered trip planning</li>
+                        <li>Personalized itineraries</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section vip-section">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">VIP experiences</p>
+                    <h2>Curated moments for unforgettable journeys</h2>
+                    <p>From sunset sails to private cultural evenings, each experience is designed with calm luxury and personal attention.</p>
+                </div>
+
+                <div class="vip-grid">
+                    <article class="vip-card reveal">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80" alt="Private sunset yacht experience">
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <span class="tag">Private</span>
+                                <span class="rating">★★★★★</span>
+                            </div>
+                            <h3>Private Sunset Yacht Experience</h3>
+                            <p>Celebrate the evening in comfort with a private sail, golden light, and tailored service.</p>
+                            <div class="card-meta-inline">
+                                <span>Capri</span>
+                                <span>From $1,200</span>
+                            </div>
+                            <a href="PrivateSunsetYachtExperience.html" class="btn btn-primary">Discover Experience</a>
+                        </div>
+                    </article>
+
+                    <article class="vip-card reveal">
+                        <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=80" alt="Private island escape">
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <span class="tag">Secluded</span>
+                                <span class="rating">★★★★★</span>
+                            </div>
+                            <h3>Private Island Escape</h3>
+                            <p>Overwater villas, clear horizons, and a whole day shaped around your pace.</p>
+                            <div class="card-meta-inline">
+                                <span>Maldives</span>
+                                <span>From $3,400</span>
+                            </div>
+                            <a href="PrivateIslandEscape.html" class="btn btn-primary">Discover Experience</a>
+                        </div>
+                    </article>
+
+                    <article class="vip-card reveal">
+                        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="Luxury mountain retreat">
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <span class="tag">Mountain</span>
+                                <span class="rating">★★★★★</span>
+                            </div>
+                            <h3>Luxury Mountain Retreat</h3>
+                            <p>Alpine lodges, spa rituals, and fireside evenings in the clouds.</p>
+                            <div class="card-meta-inline">
+                                <span>Swiss Alps</span>
+                                <span>From $2,100</span>
+                            </div>
+                            <a href="#" class="btn btn-primary">Discover Experience</a>
+                        </div>
+                    </article>
+
+                    <article class="vip-card reveal">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80" alt="Exclusive food and wine tour">
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <span class="tag">Culinary</span>
+                                <span class="rating">★★★★★</span>
+                            </div>
+                            <h3>Exclusive Food &amp; Wine Tour</h3>
+                            <p>Private tastings, vineyard lunches, and intimate dinners in exquisite settings.</p>
+                            <div class="card-meta-inline">
+                                <span>Tuscany</span>
+                                <span>From $1,600</span>
+                            </div>
+                            <a href="#" class="btn btn-primary">Discover Experience</a>
+                        </div>
+                    </article>
+
+                    <article class="vip-card reveal">
+                        <img src="https://images.unsplash.com/photo-1518391846015-55a9cc003b25?auto=format&fit=crop&w=900&q=80" alt="Private diving adventure">
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <span class="tag">Adventure</span>
+                                <span class="rating">★★★★★</span>
+                            </div>
+                            <h3>Private Diving Adventure</h3>
+                            <p>Guided reef exploration with peaceful transfers, luxury gear, and premium hospitality.</p>
+                            <div class="card-meta-inline">
+                                <span>Bali</span>
+                                <span>From $980</span>
+                            </div>
+                            <a href="#" class="btn btn-primary">Discover Experience</a>
+                        </div>
+                    </article>
+
+                    <article class="vip-card reveal">
+                        <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=900&q=80" alt="Personalized cultural experience">
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <span class="tag">Culture</span>
+                                <span class="rating">★★★★★</span>
+                            </div>
+                            <h3>Personalized Cultural Experience</h3>
+                            <p>Private guides, design-led itineraries, and thoughtful evenings shaped around local culture.</p>
+                            <div class="card-meta-inline">
+                                <span>Kyoto</span>
+                                <span>From $1,450</span>
+                            </div>
+                            <a href="#" class="btn btn-primary">Discover Experience</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section assistant-section">
+            <div class="container assistant-shell">
+                <div class="assistant-panel reveal">
+                    <p class="eyebrow">AI travel assistant</p>
+                    <h2>Your personal planner, built for effortless travel.</h2>
+                    <p>Share your preferred mood, budget, and travel dates, and our assistant will suggest refined recommendations in moments.</p>
+                    <div class="chat-bubbles">
+                        <div class="chat-bubble assistant-bubble">I can suggest serene coastal escapes, luxury stays, or cultural journeys tailored to your style.</div>
+                        <div class="chat-bubble user-bubble">Relaxing, coastal, under $3,000, 4 travelers.</div>
+                        <div class="chat-bubble assistant-bubble" id="assistantResult">Suggested destinations: Santorini, Algarve, and the Amalfi Coast. Recommended package: boutique ocean-view stay with private transfers. Estimated budget: $2,700–$3,000.</div>
+                    </div>
+                </div>
+
+                <div class="assistant-form-card reveal">
+                    <form id="assistantForm" class="assistant-form">
+                        <label>
+                            Destination preference
+                            <input type="text" id="assistantDestination" name="destination" placeholder="e.g. Mediterranean coast" required>
+                        </label>
+                        <div class="assistant-inline-grid">
+                            <label>
+                                Budget
+                                <input type="text" id="assistantBudget" name="budget" placeholder="e.g. $3,000" required>
+                            </label>
+                            <label>
+                                Travel dates
+                                <input type="text" id="assistantDates" name="dates" placeholder="e.g. June 2026" required>
+                            </label>
+                        </div>
+                        <div class="assistant-inline-grid">
+                            <label>
+                                Travelers
+                                <input type="number" id="assistantTravelers" name="travelers" value="2" min="1" required>
+                            </label>
+                            <label>
+                                Travel style
+                                <select id="assistantStyle" name="style">
+                                    <option value="Relaxation">Relaxation</option>
+                                    <option value="Adventure">Adventure</option>
+                                    <option value="Luxury">Luxury</option>
+                                    <option value="Family">Family</option>
+                                    <option value="Romantic">Romantic</option>
+                                </select>
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Plan My Trip</button>
+                    </form>
+                    <div class="assistant-loading" id="assistantLoading" aria-live="polite">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section hotels-section">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Hotels & resorts</p>
+                    <h2>Stay somewhere remarkable</h2>
+                    <p>Discover refined retreats and boutique escapes selected for their atmosphere, comfort, and thoughtful service.</p>
+                </div>
+
+                <div class="hotel-grid">
+                    <article class="hotel-card reveal">
+                        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80" alt="Maldives Ocean Resort">
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <span class="tag">Maldives</span>
+                                <span class="rating">★★★★★</span>
+                            </div>
+                            <h3>Maldives Ocean Resort</h3>
+                            <p>Overwater villas, ambient dining, and calm ocean views.</p>
+                            <div class="hotel-meta">
+                                <span>$620 / night</span>
+                                <span>Pool • Spa • Beach</span>
+                            </div>
+                            <button type="button" class="btn btn-primary view-hotel" data-hotel="maldives-ocean">View Hotel</button>
+                        </div>
+                    </article>
+
+                    <article class="hotel-card reveal">
+                        <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=900&q=80" alt="Santorini Cliff Hotel">
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <span class="tag">Santorini</span>
+                                <span class="rating">★★★★★</span>
+                            </div>
+                            <h3>Santorini Cliff Hotel</h3>
+                            <p>Cliffside suites, sunset terraces, and peaceful sea air.</p>
+                            <div class="hotel-meta">
+                                <span>$480 / night</span>
+                                <span>Breakfast • WiFi • View</span>
+                            </div>
+                            <button type="button" class="btn btn-primary view-hotel" data-hotel="santorini-cliff">View Hotel</button>
+                        </div>
+                    </article>
+
+                    <article class="hotel-card reveal">
+                        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80" alt="Dubai Luxury Resort">
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <span class="tag">Dubai</span>
+                                <span class="rating">★★★★★</span>
+                            </div>
+                            <h3>Dubai Luxury Resort</h3>
+                            <p>Skyline views, rooftop dining, and a calm urban retreat.</p>
+                            <div class="hotel-meta">
+                                <span>$710 / night</span>
+                                <span>Pool • Spa • Breakfast</span>
+                            </div>
+                            <button type="button" class="btn btn-primary view-hotel" data-hotel="dubai-luxury">View Hotel</button>
+                        </div>
+                    </article>
+
+                    <article class="hotel-card reveal">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=80" alt="Bali Tropical Villa">
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <span class="tag">Bali</span>
+                                <span class="rating">★★★★★</span>
+                            </div>
+                            <h3>Bali Tropical Villa</h3>
+                            <p>Garden villas, warm hospitality, and peaceful jungle mornings.</p>
+                            <div class="hotel-meta">
+                                <span>$360 / night</span>
+                                <span>Pool • WiFi • Breakfast</span>
+                            </div>
+                            <button type="button" class="btn btn-primary view-hotel" data-hotel="bali-villa">View Hotel</button>
+                        </div>
+                    </article>
+
+                    <article class="hotel-card reveal">
+                        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80" alt="Swiss Mountain Lodge">
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <span class="tag">Swiss Alps</span>
+                                <span class="rating">★★★★★</span>
+                            </div>
+                            <h3>Swiss Mountain Lodge</h3>
+                            <p>Warm interiors, panoramic views, and a serene alpine setting.</p>
+                            <div class="hotel-meta">
+                                <span>$540 / night</span>
+                                <span>Spa • Breakfast • View</span>
+                            </div>
+                            <button type="button" class="btn btn-primary view-hotel" data-hotel="swiss-lodge">View Hotel</button>
+                        </div>
+                    </article>
+
+                    <article class="hotel-card reveal">
+                        <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=900&q=80" alt="Paris Boutique Hotel">
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <span class="tag">Paris</span>
+                                <span class="rating">★★★★★</span>
+                            </div>
+                            <h3>Paris Boutique Hotel</h3>
+                            <p>Classic elegance, refined rooms, and effortless city access.</p>
+                            <div class="hotel-meta">
+                                <span>$420 / night</span>
+                                <span>Breakfast • WiFi • Spa</span>
+                            </div>
+                            <button type="button" class="btn btn-primary view-hotel" data-hotel="paris-boutique">View Hotel</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section testimonials-section">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">Traveler stories</p>
+                    <h2>Moments that stay with you</h2>
+                </div>
+                <div class="testimonial-grid">
+                    <article class="testimonial-card reveal">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80" alt="Traveler portrait">
+                        <h3>Amelia, London</h3>
+                        <p>“Every detail felt effortless. It was like stepping into a dream.”</p>
+                    </article>
+                    <article class="testimonial-card reveal">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80" alt="Traveler portrait">
+                        <h3>Daniel, Toronto</h3>
+                        <p>“The planning felt calm and personal. We loved every moment.”</p>
+                    </article>
+                    <article class="testimonial-card reveal">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=80" alt="Traveler portrait">
+                        <h3>Sofia, Dubai</h3>
+                        <p>“It felt luxurious without ever being overwhelming. Absolutely beautiful.”</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section cta-section">
+            <div class="container">
+                <div class="cta-card reveal">
+                    <p class="eyebrow">Blue Horizon Travel</p>
+                    <h2>Your journey begins here</h2>
+                    <p>Let us craft your perfect escape with elegance, comfort, and unforgettable design.</p>
+                    <a href="#" class="btn btn-primary">Plan My Trip</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" aria-labelledby="footer-heading">
+        <div class="container footer-shell">
+            <div class="footer-branding">
+                <a href="#" class="brand footer-brand" aria-label="Blue Horizon Travel home">
+                    <img src="logo.svg" alt="Blue Horizon Travel logo" class="brand-mark footer-mark" width="220" height="72">
+                </a>
+                <p>Luxury travel experiences crafted with timeless detail, effortless planning, and unforgettable atmosphere.</p>
+                <div class="footer-social" aria-label="Social media links">
+                    <a href="https://www.instagram.com/" class="social-link" target="_blank" rel="noreferrer" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                            <circle cx="12" cy="12" r="4.2"></circle>
+                            <circle cx="17.4" cy="6.6" r="1.1"></circle>
+                        </svg>
+                    </a>
+                    <a href="https://www.facebook.com/" class="social-link" target="_blank" rel="noreferrer" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M13.5 20v-7h2.3l.3-2.7h-2.6V3.9c0-.8.2-1.3 1.3-1.3h1.4V.1c-.3 0-1.1-.1-2.1-.1-2.1 0-3.5 1.3-3.5 3.6v2h-2.3V13h2.3v7h2.8Z"></path>
+                        </svg>
+                    </a>
+                    <a href="https://www.linkedin.com/" class="social-link" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M6.5 8.2A1.7 1.7 0 1 0 6.5 4.8a1.7 1.7 0 0 0 0 3.4ZM5.2 9.8h2.6V19H5.2zM10.1 9.8h2.5v1.2h.1c.3-.7 1.2-1.5 2.5-1.5 2.7 0 3.2 1.8 3.2 4.1V19h-2.6v-8.2c0-2-.1-4.5-2.8-4.5-2.8 0-3.2 2.2-3.2 4.4V19H10.1z"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <h3 id="footer-heading">Explore</h3>
+                <a href="#">Home</a>
+                <a href="#experience">About</a>
+                <a href="#process">Services</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="footer-meta">
+                <h3>Tailored escapes</h3>
+                <p>From island retreats to alpine adventures, every itinerary is shaped around your pace, style, and sense of wonder.</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom container">
+            <p>© 2026 Blue Horizon Travel. All rights reserved.</p>
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="booking-modal hotel-search-modal" id="hotelSearchModal" aria-hidden="true">
+        <div class="booking-backdrop" data-close-hotel-modal></div>
+        <div class="booking-panel hotel-search-panel" role="dialog" aria-modal="true" aria-labelledby="hotelSearchTitle">
+            <button class="booking-close" type="button" aria-label="Close hotel search" data-close-hotel-modal>×</button>
+            <div class="hotel-shell">
+                <div class="hotel-search-header">
+                    <p class="eyebrow">Hotel search</p>
+                    <h3 id="hotelSearchTitle">Find Your Perfect Stay</h3>
+                    <p>Refine your stay with elegant filters, flexible dates, and pricing that matches your pace.</p>
+
+                    <div class="hotel-filters-grid">
+                        <label>
+                            Budget level
+                            <select id="hotelBudgetFilter">
+                                <option value="all">All stays</option>
+                                <option value="budget">Budget Friendly</option>
+                                <option value="premium">Premium Stay</option>
+                                <option value="luxury">Luxury Experience</option>
+                            </select>
+                        </label>
+                        <label>
+                            Location
+                            <select id="hotelLocationFilter">
+                                <option value="all">Any location</option>
+                                <option value="Maldives">Maldives</option>
+                                <option value="Santorini">Santorini</option>
+                                <option value="Dubai">Dubai</option>
+                                <option value="Bali">Bali</option>
+                                <option value="Swiss Alps">Swiss Alps</option>
+                                <option value="Paris">Paris</option>
+                            </select>
+                        </label>
+                        <label>
+                            Rating
+                            <select id="hotelRatingFilter">
+                                <option value="all">Any rating</option>
+                                <option value="4">4 stars &amp; up</option>
+                                <option value="5">5 stars</option>
+                            </select>
+                        </label>
+                        <label>
+                            Hotel type
+                            <select id="hotelTypeFilter">
+                                <option value="all">Any type</option>
+                                <option value="Resort">Resort</option>
+                                <option value="Boutique">Boutique</option>
+                                <option value="Villa">Villa</option>
+                                <option value="Lodge">Lodge</option>
+                                <option value="Hotel">Hotel</option>
+                            </select>
+                        </label>
+                    </div>
+
+                    <div class="budget-chips" role="group" aria-label="Budget categories">
+                        <button type="button" class="budget-chip is-active" data-budget="all">All stays</button>
+                        <button type="button" class="budget-chip" data-budget="budget">Budget Friendly</button>
+                        <button type="button" class="budget-chip" data-budget="premium">Premium Stay</button>
+                        <button type="button" class="budget-chip" data-budget="luxury">Luxury Experience</button>
+                    </div>
+
+                    <div class="hotel-toolbar">
+                        <div>
+                            <span class="eyebrow">Results</span>
+                            <h4 id="hotelResultsCount">Showing 0 stays</h4>
+                        </div>
+                        <label class="hotel-sort">
+                            Sort by
+                            <select id="hotelSortFilter">
+                                <option value="price">Lowest price</option>
+                                <option value="rating">Highest rating</option>
+                                <option value="popular">Most popular</option>
+                            </select>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="hotel-results-section">
+                    <div id="hotelResults" class="hotel-results-grid" aria-live="polite"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="booking-modal hotel-booking-modal" id="hotelBookingModal" aria-hidden="true">
+        <div class="booking-backdrop" data-close-hotel-booking-modal></div>
+        <div class="booking-panel hotel-detail-panel" role="dialog" aria-modal="true" aria-labelledby="hotelBookingTitle">
+            <button class="booking-close" type="button" aria-label="Close hotel details" data-close-hotel-booking-modal>×</button>
+            <div class="hotel-detail-shell">
+                <div class="hotel-detail-hero">
+                    <div class="hotel-detail-gallery">
+                        <img id="hotelBookingImage" src="" alt="Selected hotel" class="hotel-detail-main-image">
+                        <div id="hotelDetailGallery" class="hotel-gallery-grid"></div>
+                    </div>
+                    <div class="hotel-detail-info">
+                        <p class="eyebrow">Hotel showcase</p>
+                        <h3 id="hotelBookingTitle">Hotel name</h3>
+                        <div class="hotel-detail-meta-row">
+                            <span id="hotelBookingLocation" class="hotel-detail-location"></span>
+                            <span id="hotelBookingRating" class="rating"></span>
+                        </div>
+                        <p id="hotelBookingSummary" class="hotel-detail-description"></p>
+                        <div class="hotel-detail-pills">
+                            <span id="hotelBookingCategory" class="tag"></span>
+                            <span id="hotelBookingType" class="tag"></span>
+                        </div>
+                        <div class="hotel-feature-box">
+                            <h4>Highlights</h4>
+                            <div id="hotelBookingFeatures" class="hotel-feature-list"></div>
+                        </div>
+                        <div class="hotel-review-card">
+                            <h4>Guest reviews</h4>
+                            <p id="hotelBookingReviews">Guest reviews</p>
+                        </div>
+                        <div class="hotel-detail-actions">
+                            <button type="button" class="btn btn-secondary" data-close-hotel-booking-modal>Back to Hotels</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="hotel-lightbox" id="hotelLightbox" aria-hidden="true">
+        <div class="hotel-lightbox-backdrop" data-close-lightbox></div>
+        <div class="hotel-lightbox-content" role="dialog" aria-modal="true" aria-label="Hotel image preview">
+            <button class="booking-close hotel-lightbox-close" type="button" aria-label="Close image preview" data-close-lightbox>×</button>
+            <img id="hotelLightboxImage" src="" alt="Hotel preview">
+        </div>
+    </div>
+
+    <div class="booking-modal" id="bookingModal" aria-hidden="true">
+        <div class="booking-backdrop" data-close-modal></div>
+        <div class="booking-panel" role="dialog" aria-modal="true" aria-labelledby="bookingTitle" aria-describedby="bookingSummary">
+            <button class="booking-close" type="button" aria-label="Close booking form" data-close-modal>×</button>
+            <div class="booking-shell">
+                <div class="booking-details">
+                    <img id="bookingImage" src="" alt="Selected travel destination">
+                    <div class="booking-details-content">
+                        <p class="eyebrow">Premium getaway</p>
+                        <h3 id="bookingTitle">Trip name</h3>
+                        <p id="bookingSummary">Travel description</p>
+
+                        <div class="booking-highlights">
+                            <div>
+                                <span>Duration</span>
+                                <strong id="bookingDuration">7 Days / 6 Nights</strong>
+                            </div>
+                            <div>
+                                <span>Departure</span>
+                                <strong id="bookingDeparture">Sep 08, 2026</strong>
+                            </div>
+                            <div>
+                                <span>Return</span>
+                                <strong id="bookingReturn">Sep 14, 2026</strong>
+                            </div>
+                        </div>
+
+                        <div class="booking-services">
+                            <h4>Included services</h4>
+                            <ul id="bookingServices"></ul>
+                        </div>
+
+                        <div class="booking-price-card">
+                            <div class="price-row">
+                                <span>Original price</span>
+                                <strong id="bookingOriginalPrice">$0</strong>
+                            </div>
+                            <div class="price-row">
+                                <span>Discount</span>
+                                <strong id="bookingDiscount">$0</strong>
+                            </div>
+                            <div class="price-row final-price">
+                                <span>Final price</span>
+                                <strong id="bookingFinalPrice">$0</strong>
+                            </div>
+                            <div class="price-row review-row">
+                                <span>Customer reviews</span>
+                                <strong id="bookingReviews">★★★★★ 4.9/5</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="booking-form-wrap">
+                    <h3>Reserve your trip</h3>
+                    <form id="bookingForm" novalidate>
+                        <div class="form-section">
+                            <h4>Personal Information</h4>
+                            <div class="form-grid">
+                                <label>
+                                    Full name
+                                    <input type="text" id="bookingName" name="name" required>
+                                </label>
+                                <label>
+                                    Email address
+                                    <input type="email" id="bookingEmail" name="email" required>
+                                </label>
+                                <label>
+                                    Phone number
+                                    <input type="tel" id="bookingPhone" name="phone" required>
+                                </label>
+                                <label>
+                                    Country
+                                    <input type="text" id="bookingCountry" name="country" required>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h4>Trip Information</h4>
+                            <div class="form-grid">
+                                <label>
+                                    Number of travelers
+                                    <input type="number" id="bookingTravelers" name="travelers" min="1" value="2" required>
+                                </label>
+                                <label>
+                                    Preferred travel date
+                                    <input type="date" id="bookingDate" name="date" required>
+                                </label>
+                                <label>
+                                    Room type
+                                    <select id="bookingRoom" name="room" required>
+                                        <option value="">Select room type</option>
+                                        <option value="Deluxe Suite">Deluxe Suite</option>
+                                        <option value="Ocean View">Ocean View</option>
+                                        <option value="Garden Villa">Garden Villa</option>
+                                    </select>
+                                </label>
+                            </div>
+                            <label class="full-width">
+                                Special requests / message
+                                <textarea id="bookingMessage" name="message" rows="3" placeholder="Tell us about your preferences..."></textarea>
+                            </label>
+                        </div>
+
+                        <label class="checkbox-row">
+                            <input type="checkbox" id="bookingTerms" name="terms" required>
+                            <span>I agree to the Terms & Conditions and privacy policy.</span>
+                        </label>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">Confirm Booking</button>
+                        </div>
+
+                        <p class="form-hint">No payment required today. We will confirm availability shortly.</p>
+                        <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <script src="script.js"></script>
 </body>
 </html>

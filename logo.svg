@@ -1,0 +1,15 @@
+<svg width="640" height="220" viewBox="0 0 640 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Blue Horizon Travel logo</title>
+  <desc id="desc">A warm, elegant travel logo featuring a golden horizon, sunset glow, and flowing wave.</desc>
+  <rect x="24" y="28" width="162" height="162" rx="44" fill="#1F2A44"/>
+  <circle cx="106" cy="108" r="38" fill="#F4C542"/>
+  <circle cx="106" cy="108" r="28" fill="#E6B325"/>
+  <path d="M68 126C80 115 92 109 106 109C120 109 132 115 144 126" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+  <path d="M68 140C80 132 92 128 106 128C120 128 132 132 144 140" stroke="#D4AF37" stroke-width="6" stroke-linecap="round"/>
+  <path d="M66 116C76 100 90 92 106 92C123 92 136 100 147 116" stroke="#F4C542" stroke-width="5" stroke-linecap="round"/>
+  <path d="M58 152C72 147 88 144 106 144C124 144 140 147 152 152" stroke="#FFFFFF" stroke-opacity="0.8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M63 117C75 112 88 110 103 110C119 110 132 113 146 120" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="4" stroke-linecap="round"/>
+  <rect x="198" y="92" width="16" height="46" rx="8" fill="#1F2A44"/>
+  <text x="220" y="95" fill="#1F2A44" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.02em">Blue Horizon</text>
+  <text x="220" y="132" fill="#D4AF37" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="0.28em">TRAVEL</text>
+</svg>
